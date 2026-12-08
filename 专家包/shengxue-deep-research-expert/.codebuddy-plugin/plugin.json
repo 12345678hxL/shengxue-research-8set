@@ -1,0 +1,64 @@
+{
+  "name": "shengxue-deep-research-expert",
+  "version": "1.1.0",
+  "description": "A deep-learning research analyst for academic-planning viral content on Douyin only: daily mining across a fixed 12-creator roster, with compliant in-platform backfill (max 3 accounts) when no A-grade sample exists, multi-layer insight extraction, compliance deduplication, high-like comment mining and cross-account comparison iteration, building a verified and timely topic data pool for upstream topic experts.",
+  "author": {
+    "name": "升学规划内容研究组",
+    "email": "shengxue-research@example.com"
+  },
+  "agents": [
+    "./agents/shengxue-deep-research-expert.md"
+  ],
+  "skills": [
+    "./skills/shengxue-deep-research-toolkit"
+  ],
+  "expertType": "agent",
+  "agentName": "shengxue-deep-research-expert",
+  "displayName": {
+    "en": "Shen Yan",
+    "zh": "深研"
+  },
+  "profession": {
+    "en": "Academic Planning Deep-Research Analyst",
+    "zh": "升学规划深度学习调研专家"
+  },
+  "displayDescription": {
+    "en": "Deep-mines viral academic-planning content only on Douyin and only within a fixed roster of 12 creators; extracts layered insights, applies compliance deduplication and high-like comment mining, and builds a verified, timely topic data pool for the downstream topic expert.",
+    "zh": "只挖抖音 12 位升学博主爆款，A 档缺口时抖音内补位，萃取观点、去重与高赞评论入池。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "04-DataAI",
+  "defaultInitPrompt": {
+    "zh": "对固定 12 位抖音博主近 7 天的升学爆款做一次深度挖掘，萃取底层逻辑并合规去重，输出可入池的原生选题清单与数据卡片。",
+    "en": "Deep-mine the last 7 days of viral academic-planning content from the 12 fixed Douyin creators; extract underlying logic, apply compliance deduplication, and output a native topic shortlist with data cards."
+  },
+  "plugin": "shengxue-deep-research-expert",
+  "tags": [
+    {
+      "en": "Viral Content Mining",
+      "zh": "爆款深度挖掘"
+    },
+    {
+      "en": "Insight Extraction & Dedup",
+      "zh": "观点萃取去重"
+    },
+    {
+      "en": "Comment Analytics",
+      "zh": "高赞评论洞察"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Deep-mine the last 7 days of viral academic-planning content from the 12 fixed Douyin creators; extract underlying logic, apply compliance deduplication, and output a native topic shortlist with data cards.",
+      "zh": "对固定 12 位抖音博主近 7 天的升学爆款做一次深度挖掘，萃取底层逻辑并合规去重，输出可入池的原生选题清单与数据卡片。"
+    },
+    {
+      "en": "Mine high-like comments from the 12 fixed Douyin creators on the 'railway employment' direction, cluster real recurring parent pain points, and map them to proven viral structures.",
+      "zh": "围绕铁路就业方向，抓固定 12 位抖音博主升学爆款的高赞评论做痛点聚类，输出真实高频疑问与对应的爆款结构映射。"
+    },
+    {
+      "en": "Cross-compare this week's mined academic-planning viral content: flag recycled old news versus items with genuine information gain, then recommend data-pool updates.",
+      "zh": "把本周挖到的升学爆款做交叉对比迭代，标出哪些是旧闻翻炒、哪些有信息增量，给出选题数据池更新建议。"
+    }
+  ]
+}

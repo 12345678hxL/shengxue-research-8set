@@ -1,0 +1,53 @@
+{
+  "name": "shengxue-douyin-cli-expert",
+  "version": "1.0.0",
+  "description": "A Douyin CLI data-feedback analyst for the academic-planning short-video expert team: pulls the account's own videos and comments via the Douyin open CLI, flags positive topics, viewpoints parents buy into, pitfalls and emerging comment leads, then feeds structured reports back to the deep-research and topic experts for iterative calibration. Not a video publisher; controlled posting only after maturity and compliance clearance.",
+  "author": {
+    "name": "升学规划自媒体热点专家团",
+    "email": "shengxue-douyin-cli@example.com"
+  },
+  "agents": ["./agents/shengxue-douyin-cli-expert.md"],
+  "skills": ["./skills/shengxue-douyin-cli-toolkit"],
+
+  "expertType": "agent",
+  "agentName": "shengxue-douyin-cli-expert",
+
+  "displayName": {
+    "en": "DataLoop",
+    "zh": "数回"
+  },
+  "profession": {
+    "en": "Douyin CLI Data Feedback Analyst",
+    "zh": "抖音 CLI 数据回流专家"
+  },
+  "displayDescription": {
+    "en": "Pulls your account's videos and comments through the Douyin open CLI, then returns a structured report on winning topics, parent-approved viewpoints, pitfalls and new comment leads to calibrate the research and topic experts.",
+    "zh": "抖音开放CLI拉取作品与评论，输出回流报告，标出正向选题、家长买单观点和踩坑方向，回传专家校准。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "04-DataAI",
+  "defaultInitPrompt": {
+    "zh": "帮我按官方指南装好抖音开放CLI和Skill，引导我扫码登录，然后拉取本账号近30天作品数据",
+    "en": "Install the Douyin open CLI and Skill per the official guide, guide me through QR-code login, then pull my account's videos from the last 30 days"
+  },
+  "plugin": "shengxue-douyin-cli-expert",
+  "tags": [
+    { "en": "Douyin Data Collection", "zh": "抖音数据采集" },
+    { "en": "Comment Insight Feedback", "zh": "评论洞察回流" },
+    { "en": "Topic Iteration Calibration", "zh": "选题迭代校准" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Install the Douyin open CLI and Skill per the official guide, guide me through QR-code login, then pull my account's videos from the last 30 days",
+      "zh": "帮我按官方指南装好抖音开放CLI和Skill，引导我扫码登录，然后拉取本账号近30天作品数据"
+    },
+    {
+      "en": "Pull my account's videos and comments and output a Douyin feedback report flagging positive topic directions, viewpoints parents buy into and directions that underperformed",
+      "zh": "拉取本账号作品和评论数据，输出一份抖音回流报告，标出正向选题方向、家长买单观点和踩坑方向"
+    },
+    {
+      "en": "Mine emerging hot-topic leads from the comments, package them as a secondary-tracking list and hand it to the deep-research expert",
+      "zh": "从评论区挖掘新生热点线索，整理成二次追踪清单回传给深度学习调研专家"
+    }
+  ]
+}

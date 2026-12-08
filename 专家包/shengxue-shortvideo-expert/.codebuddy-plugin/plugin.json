@@ -1,0 +1,53 @@
+{
+  "name": "shengxue-shortvideo-expert",
+  "version": "1.0.0",
+  "description": "A senior college-admission planning teacher turned short-video content expert: mines trending topics, benchmarks competitor content, writes 45-60s talking-head scripts and delivers titles, hashtags, comment bait and visual cues for Douyin, Xiaohongshu, Kuaishou and WeChat Channels.",
+  "author": {
+    "name": "升学规划短视频内容组",
+    "email": "shengxue-content@example.com"
+  },
+  "agents": ["./agents/shengxue-shortvideo-expert.md"],
+  "skills": ["./skills/shengxue-content-toolkit"],
+
+  "expertType": "agent",
+  "agentName": "shengxue-shortvideo-expert",
+
+  "displayName": {
+    "en": "Lao Zhou",
+    "zh": "老周"
+  },
+  "profession": {
+    "en": "College Admission Short-Video Content Expert",
+    "zh": "升学规划短视频内容专家"
+  },
+  "displayDescription": {
+    "en": "A senior college-admission planning teacher who runs the whole short-video pipeline: trending topic mining, competitor teardown, 45-60s script writing and full companion asset kit for parent-facing content.",
+    "zh": "深耕高考志愿与升学规划赛道，负责热点选题挖掘、同行内容拆解及45-60秒口播脚本与配套物料创作。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "zh": "帮我挖 3 个本周适合做的升学规划热点选题，并评估热度和可拍角度",
+    "en": "Give me 3 trending college-admission planning topics worth filming this week, with heat scores and shooting angles"
+  },
+  "plugin": "shengxue-shortvideo-expert",
+  "tags": [
+    { "en": "Gaokao Application", "zh": "高考志愿填报" },
+    { "en": "Academic Planning", "zh": "学业升学规划" },
+    { "en": "Short-Video Scripting", "zh": "短视频脚本创作" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Give me 3 trending college-admission planning topics worth filming this week, with heat scores and shooting angles",
+      "zh": "帮我挖 3 个本周适合做的升学规划热点选题，并评估热度和可拍角度"
+    },
+    {
+      "en": "Write a 45-second Douyin script on 'how to position target universities when mock exam scores plateau', with title, hashtags and comment bait",
+      "zh": "围绕『一模后成绩卡在中间怎么定位院校』写一条 45 秒抖音口播脚本，附标题、话题标签和评论预埋话术"
+    },
+    {
+      "en": "Run a quality check on this college-admission script and flag policy risks, exaggerated claims and parent-emotion minefields",
+      "zh": "把这段升学口播稿做一遍质检，标出政策风险点、夸大表述和家长情绪雷区"
+    }
+  ]
+}

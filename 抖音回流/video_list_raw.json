@@ -1,0 +1,1688 @@
+{
+ "ok": true,
+ "data": {
+  "err_no": 0,
+  "err_msg": "success",
+  "log_id": "2026120821111904118E2EE5C4EEFE7A2A",
+  "data": {
+   "Cursor": 1795001064000,
+   "HasMore": true,
+   "ItemIds": [
+    7716801082777925366,
+    7716766576048912490,
+    7716530653856337252,
+    7716519460686058858,
+    7715041638380227940,
+    7715030117491963475,
+    7714345859362100906,
+    7714310055244472553,
+    7714295242958439337,
+    7713843939337639679,
+    7713553346103346923,
+    7713447284134120804,
+    7713183911737013075,
+    7713175682163038719,
+    7712743969327279081,
+    7712681557127119850,
+    7712659413781294739,
+    7712469384745609577,
+    7712402333808164329,
+    7712385758530939126,
+    7712070196937245092,
+    7712057642135115242,
+    7711655889695442410,
+    7711652481591202532,
+    7711336383499888106,
+    7711162293804010601,
+    7710902475456408019,
+    7710889724084858729,
+    7710132539944598611,
+    7709470863763483903
+   ],
+   "AwemeList": [
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7716801082777925366,
+       "CreateTime": 1796707763,
+       "GroupId": 7716801082777925366,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "专业怎么选：电气类别只认一个 报电气，别只盯电网岗！#电气类专业 #电气类 #电气 #电气工程 #电气就业",
+       "Caption": "报电气，别只盯电网岗！#电气类专业 #电气类 #电气 #电气工程 #电气就业",
+       "ItemTitle": "专业怎么选：电气类别只认一个"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7716801082777925366/?region=CN&mid=7716800977268968219&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=cHzknS8lwbS225.s0vrsV.9mleYGg26CSVcNw5l9.H8-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/o8DiAE1AVQKFaFwA2DVfAkOrfmAcC9g6vrI5AA",
+        "UrlList": [
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/o8DiAE1AVQKFaFwA2DVfAkOrfmAcC9g6vrI5AA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=elOAyMA4luTbNAwlYfWuKCjQBT4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/o8DiAE1AVQKFaFwA2DVfAkOrfmAcC9g6vrI5AA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=6zE2kjoL6qKlxr%2F98BRPTYzXQao%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/o8DiAE1AVQKFaFwA2DVfAkOrfmAcC9g6vrI5AA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=19YI6s%2FWB%2FyvtrKCyCnPjTUo23U%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 0,
+       "DiggCountI64": 2,
+       "ShareCountI64": 0,
+       "CollectCount": 1
+      }
+     },
+     "RelatedUserInfo": {
+      "7716801082777925366.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      },
+      "7716800977268968219.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7716766576048912490,
+       "CreateTime": 1796699731,
+       "GroupId": 7716766576048912490,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "芯片设计岗，央企在招这个专业 报芯片，别只盯微电子！#芯片技术 #芯片设计 #芯片设计工程师 #芯片设计公司 #原创剪辑",
+       "Caption": "报芯片，别只盯微电子！#芯片技术 #芯片设计 #芯片设计工程师 #芯片设计公司 #原创剪辑",
+       "ItemTitle": "芯片设计岗，央企在招这个专业"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7716766576048912490/?region=CN&mid=7491907899728414732&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=SzWleLk8pko6bxakdePQdzgix0jPIsZPgP2boLG6IrU-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/oUuXKZsiA9euAIXE2Ci1AdABgjD2AA5hf7iAu8",
+        "UrlList": [
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/oUuXKZsiA9euAIXE2Ci1AdABgjD2AA5hf7iAu8~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=BoXi0cmtWPWTpD948bdPjsoC29Q%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/oUuXKZsiA9euAIXE2Ci1AdABgjD2AA5hf7iAu8~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=aTLfNgrgSFtvsU%2FhaVGE8Xgj%2Fd4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/oUuXKZsiA9euAIXE2Ci1AdABgjD2AA5hf7iAu8~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=5IdGOeO0kQeCsS05xwO4hQMk41k%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 3,
+       "ShareCountI64": 0,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7716766576048912490.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7716530653856337252,
+       "CreateTime": 1796644799,
+       "GroupId": 7716530653856337252,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "电气本科专业目录，三家用工单位入口不同 同叫电气，入口分三类！#电气工程 #电气自动化 #电气专业及其自动化  #电气专业就业前景  #电气专业",
+       "Caption": "同叫电气，入口分三类！#电气工程 #电气自动化 #电气专业及其自动化  #电气专业就业前景  #电气专业",
+       "ItemTitle": "电气本科专业目录，三家用工单位入口不同"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7716530653856337252/?region=CN&mid=7491907899728414732&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=5BtSt1oy2s7VVlBX9xf9aFdEg90isp4j9GMGO.AWsh8-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813c001/oYAWAfSzDBAWFA9BXtEPTsIyLEGQ4EtAke71eA",
+        "UrlList": [
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/oYAWAfSzDBAWFA9BXtEPTsIyLEGQ4EtAke71eA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=Co5oHV4Sm1%2FYwOUxm6u5nzOTiY0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/oYAWAfSzDBAWFA9BXtEPTsIyLEGQ4EtAke71eA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=smEmNZLQjyY8eScM%2BJuxGQS0LA8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/oYAWAfSzDBAWFA9BXtEPTsIyLEGQ4EtAke71eA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=3xjkYvXagH%2Fs%2B64jpAMTrFeuxqw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 2,
+       "ShareCountI64": 0,
+       "CollectCount": 1
+      }
+     },
+     "RelatedUserInfo": {
+      "7716530653856337252.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7716519460686058858,
+       "CreateTime": 1796642193,
+       "GroupId": 7716519460686058858,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "专业冷热看岗位结构！怎么看？ 别用榜单定专业冷热！#冷门专业 #冷门专业报考 #冷门专业盘点 #冷门专业有哪些 #冷门专业就业前景分析",
+       "Caption": "别用榜单定专业冷热！#冷门专业 #冷门专业报考 #冷门专业盘点 #冷门专业有哪些 #冷门专业就业前景分析",
+       "ItemTitle": "专业冷热看岗位结构！怎么看？"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7716519460686058858/?region=CN&mid=7662596401323182131&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=F.LxARN3qm5GxXjVxSG9kJoj9X6r6o7aY67ihFj1nFQ-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813c001/o09CVFARASkfApFCWrs2AsDWyAEAIAwfDplLEg",
+        "UrlList": [
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/o09CVFARASkfApFCWrs2AsDWyAEAIAwfDplLEg~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=%2FBXK%2Blc5Izy0AdBnWSGymLnURiI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/o09CVFARASkfApFCWrs2AsDWyAEAIAwfDplLEg~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=8MHSyJ8YpT%2BFG1sk287rXEUcaEA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p3-sign.douyinpic.com/tos-cn-i-0813c001/o09CVFARASkfApFCWrs2AsDWyAEAIAwfDplLEg~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=aa3TOIILoIz46tzPPPydBcyTrw8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 1,
+       "ShareCountI64": 0,
+       "CollectCount": 1
+      }
+     },
+     "RelatedUserInfo": {
+      "7716519460686058858.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      },
+      "7662596401323182131.63586674852": {
+       "BaseInfo": {
+        "OpenId": "_000g5B2JcebjmRHsJy3D9GvnHr8JkR7EXUF",
+        "ShortId": 41530084,
+        "Nickname": "阔乐",
+        "Signature": "",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7715041638380227940,
+       "CreateTime": 1796298111,
+       "GroupId": 7715041638380227940,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "电子信息工程，去处不止互联网！ 学电子的，也能进电网。#电子信息工程 #电子信息工程专业 #电子信息类 #电子信息类就业方向 #电网招聘",
+       "Caption": "学电子的，也能进电网。#电子信息工程 #电子信息工程专业 #电子信息类 #电子信息类就业方向 #电网招聘",
+       "ItemTitle": "电子信息工程，去处不止互联网！"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7715041638380227940/?region=CN&mid=7491928508722169906&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=IZJdhKNs9jEXouURzXiyPDsFWQALOM648n_TubZnHtk-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 961,
+        "Uri": "tos-cn-p-0015/oMVUDFDa9AA40IXdxREE5VBAVBngXuNyErffFU",
+        "UrlList": [
+         "https://p11-sign.douyinpic.com/tos-cn-p-0015/oMVUDFDa9AA40IXdxREE5VBAVBngXuNyErffFU~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=u4l%2FamHGLrYTOUbiewaWmvoLdXA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMVUDFDa9AA40IXdxREE5VBAVBngXuNyErffFU~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=bSG07q6Sbize56DCJ7scwGurelY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p3-sign.douyinpic.com/tos-cn-p-0015/oMVUDFDa9AA40IXdxREE5VBAVBngXuNyErffFU~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=Yo0%2BVWnEpwKox5JyJcpg5fhUXA8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 4,
+       "ShareCountI64": 0,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7715041638380227940.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7715030117491963475,
+       "CreateTime": 1796295428,
+       "GroupId": 7715030117491963475,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "同分的两所学校，出路可能差一大截！ 同一层次的学校，四年后可能是两条路。#升学规划 #升学指导 #升学路径 #志愿填报 #志愿规划填报#志愿规划填报",
+       "Caption": "同一层次的学校，四年后可能是两条路。#升学规划 #升学指导 #升学路径 #志愿填报 #志愿规划填报#志愿规划填报",
+       "ItemTitle": "同分的两所学校，出路可能差一大截！"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7715030117491963475/?region=CN&mid=7632155780385490971&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=GlzBzYmpEmd.Mt0dxRBjk39ztszajvncce62GYHmGGU-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813c001/okiVtA11iAZmA8uAixIKAeSCD1RfILVAAT4gEB",
+        "UrlList": [
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/okiVtA11iAZmA8uAixIKAeSCD1RfILVAAT4gEB~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=Z%2BFSoui7BvLL4CnOYNcIFyEHjTY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/okiVtA11iAZmA8uAixIKAeSCD1RfILVAAT4gEB~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=%2FEmYuTYwT7wnkT4QXbOxest5e2M%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/okiVtA11iAZmA8uAixIKAeSCD1RfILVAAT4gEB~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=b7J3NkJmaRRys0v5sHeXILLVaBc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 3,
+       "ShareCountI64": 0,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7715030117491963475.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      },
+      "7632155780385490971.2075493055600152": {
+       "BaseInfo": {
+        "OpenId": "_000mioqVShdeaqvgLXj8HO_KgAIFX5AqShe",
+        "ShortId": 3963546508,
+        "Nickname": "记不七",
+        "Signature": "爱生活 爱音乐",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7714345859362100906,
+       "CreateTime": 1796136112,
+       "GroupId": 7714345859362100906,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "广东选调生1362名：应届生升学规划怎么做？ 广东选调生公告发了，1362个名额！#广东选调生 #广东选调 #广东选调生公告 #广东选调生面试 #广东选调生机考",
+       "Caption": "广东选调生公告发了，1362个名额！#广东选调生 #广东选调 #广东选调生公告 #广东选调生面试 #广东选调生机考",
+       "ItemTitle": "广东选调生1362名：应届生升学规划怎么做？"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7714345859362100906/?region=CN&mid=7632155780385490971&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=_9TU_U6_LdFBMFsr.fl2ieNBVknOPF5wIRXMsN3L.KA-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/osAOAAzrLgvPjwmi7FIar7I3BAIawiac8A4AE",
+        "UrlList": [
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/osAOAAzrLgvPjwmi7FIar7I3BAIawiac8A4AE~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=OAt2MXXSoNJOOM51813m8gVeUWM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/osAOAAzrLgvPjwmi7FIar7I3BAIawiac8A4AE~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=q0Qh3HdQY%2BJqYLTlnxkFD27N2YI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/osAOAAzrLgvPjwmi7FIar7I3BAIawiac8A4AE~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=Fp4GbVA%2FBM2NSGDBAoQN8AoISUs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 2,
+       "ShareCountI64": 0,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7714345859362100906.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      },
+      "7632155780385490971.2075493055600152": {
+       "BaseInfo": {
+        "OpenId": "_000mioqVShdeaqvgLXj8HO_KgAIFX5AqShe",
+        "ShortId": 3963546508,
+        "Nickname": "记不七",
+        "Signature": "爱生活 爱音乐",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7714310055244472553,
+       "CreateTime": 1796127776,
+       "GroupId": 7714310055244472553,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "飞行器制造毕业去这三类单位 飞行器制造不止造飞机！盯着航空央企的家长，容易把专业想窄#飞行器制造 #飞行器制造工程 #飞行器制造工程专业 #飞行器制造技术专业 #飞行器制造学院",
+       "Caption": "飞行器制造不止造飞机！盯着航空央企的家长，容易把专业想窄#飞行器制造 #飞行器制造工程 #飞行器制造工程专业 #飞行器制造技术专业 #飞行器制造学院",
+       "ItemTitle": "飞行器制造毕业去这三类单位"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7714310055244472553/?region=CN&mid=7529184760859428874&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=UXHCHDNc.F6XcBzAqs1RB4BwkYlITyrCBPTIsmgz1Zs-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/o4dnwA1D2QaA7MffzAIAp2DsA66FECfuIAdedO",
+        "UrlList": [
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/o4dnwA1D2QaA7MffzAIAp2DsA66FECfuIAdedO~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=oVl2WbBBzwpNZ4hotFZEjiEY%2FUk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p9-sign.douyinpic.com/tos-cn-i-0813/o4dnwA1D2QaA7MffzAIAp2DsA66FECfuIAdedO~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=3NHvLjoYBtmzphWFcllAjNN0fxM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/o4dnwA1D2QaA7MffzAIAp2DsA66FECfuIAdedO~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=ZDuazQkgcR41%2FEKKryjEqVWAo0g%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 2,
+       "ShareCountI64": 1,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7714310055244472553.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7714295242958439337,
+       "CreateTime": 1796124327,
+       "GroupId": 7714295242958439337,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "油气储运和石油工程差在哪？ 分数够一本却怕选错专业，这一条能帮你把油气储运排掉一半疑问。#油气储运 #油气储运工程 #油气储运工程专业 #油气储运行业 #油气储运公司",
+       "Caption": "分数够一本却怕选错专业，这一条能帮你把油气储运排掉一半疑问。#油气储运 #油气储运工程 #油气储运工程专业 #油气储运行业 #油气储运公司",
+       "ItemTitle": "油气储运和石油工程差在哪？"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7714295242958439337/?region=CN&mid=7632240157672638480&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=WnCgfd0C6OoMo4OY7fRWa3sW.8ZG56ev3FrtGxU0iLk-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/okSO8XghfAEksaAvABe1mXCDriADiAAI31AIW9",
+        "UrlList": [
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/okSO8XghfAEksaAvABe1mXCDriADiAAI31AIW9~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=xfVR5BkK5vUFoX8b8N2%2BzSvThY4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/okSO8XghfAEksaAvABe1mXCDriADiAAI31AIW9~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=4eRZ%2BAqxO7j7vtB2GugGpXQNwbo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p3-sign.douyinpic.com/tos-cn-i-0813/okSO8XghfAEksaAvABe1mXCDriADiAAI31AIW9~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=JwooFoqujck5LHztMKvOpjT4KlM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 5,
+       "ShareCountI64": 0,
+       "CollectCount": 3
+      }
+     },
+     "RelatedUserInfo": {
+      "7714295242958439337.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7713843939337639679,
+       "CreateTime": 1796019250,
+       "GroupId": 7713843939337639679,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "电气毕业主要去这三类单位 电气工程毕业，主要去电网、发电厂、电气设备这三类单位。#电网 #发电厂及电力系统专业 #电气工程及其自动化 #电气自动化 #电网招聘",
+       "Caption": "电气工程毕业，主要去电网、发电厂、电气设备这三类单位。#电网 #发电厂及电力系统专业 #电气工程及其自动化 #电气自动化 #电网招聘",
+       "ItemTitle": "电气毕业主要去这三类单位"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7713843939337639679/?region=CN&mid=7450290426038487090&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=56JAVfTPBC3TmnfchOxoqbU8GfWRR_uktPNDprqvBJM-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/oY9CPFAAA9gfAiDver8JAKDaSAIAQAoyDRJJEg",
+        "UrlList": [
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/oY9CPFAAA9gfAiDver8JAKDaSAIAQAoyDRJJEg~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=cXYDSkztKVATEWwOasP4xGIKF%2BM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/oY9CPFAAA9gfAiDver8JAKDaSAIAQAoyDRJJEg~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=qrKdvaDMlxUHoHZ2QZXo3ym3fTA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/oY9CPFAAA9gfAiDver8JAKDaSAIAQAoyDRJJEg~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=aXd6ckhS6RwCJ8wKhyWX1oVVZsY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 0,
+       "DiggCountI64": 2,
+       "ShareCountI64": 0,
+       "CollectCount": 4
+      }
+     },
+     "RelatedUserInfo": {
+      "7713843939337639679.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7713553346103346923,
+       "CreateTime": 1795951591,
+       "GroupId": 7713553346103346923,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "专升本户籍年限，从高考报名算起 报名没留意户籍，等到孩子读专科才卡住，家长心里发紧#专升本 #专升本考试 #广东专升本 #广东专升本考试 #广东专升本录取",
+       "Caption": "报名没留意户籍，等到孩子读专科才卡住，家长心里发紧#专升本 #专升本考试 #广东专升本 #广东专升本考试 #广东专升本录取",
+       "ItemTitle": "专升本户籍年限，从高考报名算起"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7713553346103346923/?region=CN&mid=7491928508722169906&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=Rqagi66.4ykEY3GRn1qT2dlkxl1zRsq79TeK81P0Sk8-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/o4fMDsAAeAItALGfDE2MEzIAyL29DMAA0MIECf",
+        "UrlList": [
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/o4fMDsAAeAItALGfDE2MEzIAyL29DMAA0MIECf~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=NJ%2BjfoxhGtiYhLqfywmxpzpMoC4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/o4fMDsAAeAItALGfDE2MEzIAyL29DMAA0MIECf~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=AXbeNa0lnxkJculhpycO47qJmCs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p3-sign.douyinpic.com/tos-cn-i-0813/o4fMDsAAeAItALGfDE2MEzIAyL29DMAA0MIECf~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=mxvsi2hu7F5YUMJ66CjsbznXFCM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 4,
+       "DiggCountI64": 1,
+       "ShareCountI64": 0,
+       "CollectCount": 1
+      }
+     },
+     "RelatedUserInfo": {
+      "7713553346103346923.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7713447284134120804,
+       "CreateTime": 1795926896,
+       "GroupId": 7713447284134120804,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "孩子专科能报铁路岗吗？这三看家长要留意！ 家里孩子专科能和本科报同一个岗位吗？#铁路岗 #铁路岗位招聘 #专科铁路 #铁路专科就业 #原创剪辑",
+       "Caption": "家里孩子专科能和本科报同一个岗位吗？#铁路岗 #铁路岗位招聘 #专科铁路 #铁路专科就业 #原创剪辑",
+       "ItemTitle": "孩子专科能报铁路岗吗？这三看家长要留意！"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7713447284134120804/?region=CN&mid=7632240157672638480&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=uzqevtWyZU5rStZPvgW1m9yUHsJ7IVJm1o60VVWf0Mg-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813c001/o0qIgPCEWiAqAnrlfF6EA9EALD10fQAA9ACtAD",
+        "UrlList": [
+         "https://p3-sign.douyinpic.com/tos-cn-i-0813c001/o0qIgPCEWiAqAnrlfF6EA9EALD10fQAA9ACtAD~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=Zm4C07Ap8VGEoSmUkmuxg19eGxI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/o0qIgPCEWiAqAnrlfF6EA9EALD10fQAA9ACtAD~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=FZiWA8cCOLGj%2B2CE5QzZI5LKHPQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/o0qIgPCEWiAqAnrlfF6EA9EALD10fQAA9ACtAD~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=gFFiivpO2nTPVBjlsVy11OttqjE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 1,
+       "ShareCountI64": 0,
+       "CollectCount": 1
+      }
+     },
+     "RelatedUserInfo": {
+      "7713447284134120804.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7713183911737013075,
+       "CreateTime": 1795865575,
+       "GroupId": 7713183911737013075,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "核工程专业，学的什么？毕业能去哪？ 核工程到底学什么，毕业去哪？一次说清！#核工程 #核工程与核技术 #核工程类有什么专业 #核工程就业前景 #核工程类",
+       "Caption": "核工程到底学什么，毕业去哪？一次说清！#核工程 #核工程与核技术 #核工程类有什么专业 #核工程就业前景 #核工程类",
+       "ItemTitle": "核工程专业，学的什么？毕业能去哪？"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7713183911737013075/?region=CN&mid=7632240157672638480&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=hyGiLkM8DMb4b2GAIQ_GKywYKwCvnNkVT2nQifemq_U-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/ocABqdWhAd75IHlBLXAAfIQGVAnGFASEMZeR0f",
+        "UrlList": [
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/ocABqdWhAd75IHlBLXAAfIQGVAnGFASEMZeR0f~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=2H9vCxnuKBshIBef8qae%2B1jiFLA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/ocABqdWhAd75IHlBLXAAfIQGVAnGFASEMZeR0f~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=fDM4CIHjvC1aSeT6jGy7Dz%2BIq24%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/ocABqdWhAd75IHlBLXAAfIQGVAnGFASEMZeR0f~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=j%2FyYxRJyYEFhIttEsr7FNGzIsPo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 5,
+       "ShareCountI64": 1,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7713183911737013075.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7713175682163038719,
+       "CreateTime": 1795863659,
+       "GroupId": 7713175682163038719,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "自动化专业，学的什么？能去哪？ 孩子想学自动化，先别急着看名字，听我说完#自动化 #自动化专业 #自动化专业就业前景 #自动化专业介绍 #原创剪辑",
+       "Caption": "孩子想学自动化，先别急着看名字，听我说完#自动化 #自动化专业 #自动化专业就业前景 #自动化专业介绍 #原创剪辑",
+       "ItemTitle": "自动化专业，学的什么？能去哪？"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7713175682163038719/?region=CN&mid=7491928508722169906&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=PfxdWW2Dj8CYBeqbzVb93EaQmnzdBLW2C_b5gkX1HqI-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/oAAeWLg3ACR7fGaBQeaBvtAhAiIBFW4GAAEVIU",
+        "UrlList": [
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/oAAeWLg3ACR7fGaBQeaBvtAhAiIBFW4GAAEVIU~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=EsNKnYgPBQ7NtovPTUpVzC9wzuI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/oAAeWLg3ACR7fGaBQeaBvtAhAiIBFW4GAAEVIU~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=Dc7AnLEloYeUZ8xiR3M47RlrVcw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/oAAeWLg3ACR7fGaBQeaBvtAhAiIBFW4GAAEVIU~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=re9NwlowpDS6frmePATZIIva5zU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 3,
+       "ShareCountI64": 0,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7713175682163038719.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7712743969327279081,
+       "CreateTime": 1795763143,
+       "GroupId": 7712743969327279081,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "签约前这几行要看清，尤其第三处！ 录用通知到手，很多家长第一反应是高兴。先别急，把签约那张纸从头到尾看完，再看别的。#铁路签约 #铁路录取 #铁路通知 #铁路职工 #铁路人",
+       "Caption": "录用通知到手，很多家长第一反应是高兴。先别急，把签约那张纸从头到尾看完，再看别的。#铁路签约 #铁路录取 #铁路通知 #铁路职工 #铁路人",
+       "ItemTitle": "签约前这几行要看清，尤其第三处！"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7712743969327279081/?region=CN&mid=7662596401323182131&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=Q72TocCUjm3pJ6N8NSm1vdcMPdNyezwcLE90R7riZOw-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813c001/oIQ7bGWAlfH9ZnQSGBIaHELAAAAENAeMIVBAfu",
+        "UrlList": [
+         "https://p3-sign.douyinpic.com/tos-cn-i-0813c001/oIQ7bGWAlfH9ZnQSGBIaHELAAAAENAeMIVBAfu~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=5%2Bi1p5q184%2BSQtNoo%2BTlMjcuaY8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/oIQ7bGWAlfH9ZnQSGBIaHELAAAAENAeMIVBAfu~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=5B7Vt%2F4HWtcM1bgwx3R0IQLrORo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/oIQ7bGWAlfH9ZnQSGBIaHELAAAAENAeMIVBAfu~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=p%2BDZwRi8MnVuRLy1qfrjcxnnJNA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 0,
+       "DiggCountI64": 2,
+       "ShareCountI64": 0,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7712743969327279081.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      },
+      "7662596401323182131.63586674852": {
+       "BaseInfo": {
+        "OpenId": "_000g5B2JcebjmRHsJy3D9GvnHr8JkR7EXUF",
+        "ShortId": 41530084,
+        "Nickname": "阔乐",
+        "Signature": "",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7712681557127119850,
+       "CreateTime": 1795748612,
+       "GroupId": 7712681557127119850,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "铁路面试心里没底？先看这三个方向 孩子拿到面试通知，心里发怵的通常是同一件事：会不会问到答不上来？#铁路面试 #铁路面试问题 #铁路面试流程 #铁路面试技巧 #铁路面试注意事项",
+       "Caption": "孩子拿到面试通知，心里发怵的通常是同一件事：会不会问到答不上来？#铁路面试 #铁路面试问题 #铁路面试流程 #铁路面试技巧 #铁路面试注意事项",
+       "ItemTitle": "铁路面试心里没底？先看这三个方向"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7712681557127119850/?region=CN&mid=7491928508722169906&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=5L5tSPcKYHfzrnQAhJefwTaJuVAL7VCcfzhR_tSrfgg-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813c001/oIDIADAnICMCcEEVuf98Ac7ADL4PPglyAfAAFr",
+        "UrlList": [
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/oIDIADAnICMCcEEVuf98Ac7ADL4PPglyAfAAFr~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=ujpAvSBk3GjjzJvU3FUMIBAhqLk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/oIDIADAnICMCcEEVuf98Ac7ADL4PPglyAfAAFr~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=6mQNY%2F%2FbOTbhz1o55UiPsA%2BKut4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/oIDIADAnICMCcEEVuf98Ac7ADL4PPglyAfAAFr~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=%2FYEr4gVDYdzL2QIWINvCX7HydYA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 4,
+       "ShareCountI64": 2,
+       "CollectCount": 4
+      }
+     },
+     "RelatedUserInfo": {
+      "7712681557127119850.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7712659413781294739,
+       "CreateTime": 1795743456,
+       "GroupId": 7712659413781294739,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "孩子想进铁路，先查学校的这三处公开信息 评论区有家长问：湖北的学校怎么挑？今天不点名学校，也不做排名，只教一个自己查的方法。#湖北铁路 #湖北铁路集团 #湖北铁路规划 #铁路信息查询 #铁路信息",
+       "Caption": "评论区有家长问：湖北的学校怎么挑？今天不点名学校，也不做排名，只教一个自己查的方法。#湖北铁路 #湖北铁路集团 #湖北铁路规划 #铁路信息查询 #铁路信息",
+       "ItemTitle": "孩子想进铁路，先查学校的这三处公开信息"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7712659413781294739/?region=CN&mid=7662596401323182131&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=IsrZKfi9HPIimEWEEeqC6kr86wQWh3NqKuXOkX5Kra4-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/o0AA6rDbFAZ2C3IRA9UpACqAflCEIDAfgrNR8E",
+        "UrlList": [
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/o0AA6rDbFAZ2C3IRA9UpACqAflCEIDAfgrNR8E~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=MqjS12ph3cIELg4WVSEzS0MhAdo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/o0AA6rDbFAZ2C3IRA9UpACqAflCEIDAfgrNR8E~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=JC9aln9k09iTGBvGu5yTxO1qiRA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/o0AA6rDbFAZ2C3IRA9UpACqAflCEIDAfgrNR8E~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=Ba2BwZLeYPaNQ4eS6ZgVkPbDqoQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 1,
+       "ShareCountI64": 0,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7712659413781294739.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      },
+      "7662596401323182131.63586674852": {
+       "BaseInfo": {
+        "OpenId": "_000g5B2JcebjmRHsJy3D9GvnHr8JkR7EXUF",
+        "ShortId": 41530084,
+        "Nickname": "阔乐",
+        "Signature": "",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7712469384745609577,
+       "CreateTime": 1795699211,
+       "GroupId": 7712469384745609577,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "铁路局、地铁、省铁投，三条路差在哪？ 孩子想进铁路，家长先搞清楚一件事：铁路不是一个单位，是三条不同的路。#铁路局 #铁路运输 #铁路建设 #铁路 #铁路方向",
+       "Caption": "孩子想进铁路，家长先搞清楚一件事：铁路不是一个单位，是三条不同的路。#铁路局 #铁路运输 #铁路建设 #铁路 #铁路方向",
+       "ItemTitle": "铁路局、地铁、省铁投，三条路差在哪？"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7712469384745609577/?region=CN&mid=7662596401323182131&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=p1x2aFMSOdsJbLxLIzMIbj6daaHLDt4yZuDPimttKmU-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/okDAbCAATFIYACDAOryl9OgAHEIHfAJDQQYeUb",
+        "UrlList": [
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/okDAbCAATFIYACDAOryl9OgAHEIHfAJDQQYeUb~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=ci9NZDpBKV2xkveXIFFsrpq6%2F%2FM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/okDAbCAATFIYACDAOryl9OgAHEIHfAJDQQYeUb~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=FZN6L2Wfcp%2BgdAbBYdEY9UiyQ7I%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/okDAbCAATFIYACDAOryl9OgAHEIHfAJDQQYeUb~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=QgtitxZryJTFzyyAzyqiSR5bB5w%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 6,
+       "ShareCountI64": 3,
+       "CollectCount": 8
+      }
+     },
+     "RelatedUserInfo": {
+      "7662596401323182131.63586674852": {
+       "BaseInfo": {
+        "OpenId": "_000g5B2JcebjmRHsJy3D9GvnHr8JkR7EXUF",
+        "ShortId": 41530084,
+        "Nickname": "阔乐",
+        "Signature": "",
+        "OpenUniqueId": ""
+       }
+      },
+      "7712469384745609577.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7712402333808164329,
+       "CreateTime": 1795683600,
+       "GroupId": 7712402333808164329,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "广州地铁校招节奏，升学规划早铺路 想让孩子将来进广州地铁，高三这一年就能开始铺路#地铁 #地铁校招 #地铁专业 #地铁招聘 #广铁集团#广铁集团",
+       "Caption": "想让孩子将来进广州地铁，高三这一年就能开始铺路#地铁 #地铁校招 #地铁专业 #地铁招聘 #广铁集团#广铁集团",
+       "ItemTitle": "广州地铁校招节奏，升学规划早铺路"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7712402333808164329/?region=CN&mid=7662596401323182131&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=L4XL6_xy9K2mejoMoxje9dKbqCDvNkCxY6iyhWqU9Lk-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/oUmELqSbAB9glDmHoGiAg0IieAybA0tvAAC1Af",
+        "UrlList": [
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/oUmELqSbAB9glDmHoGiAg0IieAybA0tvAAC1Af~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=PMB6U9vyC%2B01f5GvCldxieVlu0U%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/oUmELqSbAB9glDmHoGiAg0IieAybA0tvAAC1Af~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=dI%2BiDQBqRGo9Q0w1FRQ3QScQSJ0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/oUmELqSbAB9glDmHoGiAg0IieAybA0tvAAC1Af~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=OgFt%2BWrKpVHpCQekxuG28DM8%2F24%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 4,
+       "DiggCountI64": 4,
+       "ShareCountI64": 0,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7662596401323182131.63586674852": {
+       "BaseInfo": {
+        "OpenId": "_000g5B2JcebjmRHsJy3D9GvnHr8JkR7EXUF",
+        "ShortId": 41530084,
+        "Nickname": "阔乐",
+        "Signature": "",
+        "OpenUniqueId": ""
+       }
+      },
+      "7712402333808164329.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7712385758530939126,
+       "CreateTime": 1795679741,
+       "GroupId": 7712385758530939126,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "水利水电工程，学的什么？去哪？ 孩子想学水利水电工程，先别急着看名字，听我说完。#水利水电 #水利水电工程 #水利水电专业 #水利发电 #原创剪辑",
+       "Caption": "孩子想学水利水电工程，先别急着看名字，听我说完。#水利水电 #水利水电工程 #水利水电专业 #水利发电 #原创剪辑",
+       "ItemTitle": "水利水电工程，学的什么？去哪？"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7712385758530939126/?region=CN&mid=7632155780385490971&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=7RGtIMd22ohoKCt3bHJCVDDziM.ez6XVK.nPIrwmtuo-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 961,
+        "Uri": "tos-cn-p-0015/okYIBV4wEFAquDCAQ7LDGOjOeRyDXwWP1BZfCf",
+        "UrlList": [
+         "https://p11-sign.douyinpic.com/tos-cn-p-0015/okYIBV4wEFAquDCAQ7LDGOjOeRyDXwWP1BZfCf~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=c7UpnoKhqGQiEW3sWvE1Jp4YVvc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/okYIBV4wEFAquDCAQ7LDGOjOeRyDXwWP1BZfCf~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=xiNH6q7HbEVWrHJuy8m%2B5PSw6iY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-p-0015/okYIBV4wEFAquDCAQ7LDGOjOeRyDXwWP1BZfCf~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=2KJcuJiYUSDM%2F7eruTHts1kAiCs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 4,
+       "DiggCountI64": 6,
+       "ShareCountI64": 0,
+       "CollectCount": 6
+      }
+     },
+     "RelatedUserInfo": {
+      "7712385758530939126.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      },
+      "7632155780385490971.2075493055600152": {
+       "BaseInfo": {
+        "OpenId": "_000mioqVShdeaqvgLXj8HO_KgAIFX5AqShe",
+        "ShortId": 3963546508,
+        "Nickname": "记不七",
+        "Signature": "爱生活 爱音乐",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7712070196937245092,
+       "CreateTime": 1795606268,
+       "GroupId": 7712070196937245092,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "测控技术与仪器，学的什么？能去哪？ 孩子想学测控技术与仪器，先别急着看名字，听我说完。#测控技术与仪器专业 #测控技术与仪器 #测控技术与仪器专业介绍 #原创剪辑",
+       "Caption": "孩子想学测控技术与仪器，先别急着看名字，听我说完。#测控技术与仪器专业 #测控技术与仪器 #测控技术与仪器专业介绍 #原创剪辑",
+       "ItemTitle": "测控技术与仪器，学的什么？能去哪？"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7712070196937245092/?region=CN&mid=7632240157672638480&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=ZVPU_lTCUUR.hku5X2XCNpL.1KSMeJC0Dp5g57Fq7.w-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813c001/okbBDffdAEdDItxT4ArgFCiGE39sAAaBAA3Aon",
+        "UrlList": [
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/okbBDffdAEdDItxT4ArgFCiGE39sAAaBAA3Aon~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=d1mtfAdqMEx9DmW0fOW4tPeE1og%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p9-sign.douyinpic.com/tos-cn-i-0813c001/okbBDffdAEdDItxT4ArgFCiGE39sAAaBAA3Aon~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=1K%2FlS5eLVPL6c47H0R2Q5YsKK74%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/okbBDffdAEdDItxT4ArgFCiGE39sAAaBAA3Aon~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=yXkeeOrOaoq1g8fxEkgsTibkOLU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 5,
+       "ShareCountI64": 0,
+       "CollectCount": 5
+      }
+     },
+     "RelatedUserInfo": {
+      "7712070196937245092.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7712057642135115242,
+       "CreateTime": 1795603346,
+       "GroupId": 7712057642135115242,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "深圳机场秋招电气岗：专业怎么选？ 深圳机场秋招电气岗，十一月三十日截止。#深圳机场 #秋招 #电气岗位 #电气工程 #机电一体化#机电一体化",
+       "Caption": "深圳机场秋招电气岗，十一月三十日截止。#深圳机场 #秋招 #电气岗位 #电气工程 #机电一体化#机电一体化",
+       "ItemTitle": "深圳机场秋招电气岗：专业怎么选？"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7712057642135115242/?region=CN&mid=7491928508722169906&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=N1CfqE3qgObXAgGtIzp5UPWcmMUYo6s2YA5.OSHo4n0-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813c001/o8AourcVDIA11GetAxFADo9XpCfkrAAEEGgKAB",
+        "UrlList": [
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/o8AourcVDIA11GetAxFADo9XpCfkrAAEEGgKAB~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=mgSKYdc6equIkDzpEXRs8UaP4m0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/o8AourcVDIA11GetAxFADo9XpCfkrAAEEGgKAB~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=u2FZXqxxaOVQDQjMEKkfc5o2ouo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/o8AourcVDIA11GetAxFADo9XpCfkrAAEEGgKAB~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=2zYOrEonnSx4qsclNVKjexStoiQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 3,
+       "DiggCountI64": 4,
+       "ShareCountI64": 1,
+       "CollectCount": 4
+      }
+     },
+     "RelatedUserInfo": {
+      "7712057642135115242.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7711655889695442410,
+       "CreateTime": 1795509805,
+       "GroupId": 7711655889695442410,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "省铁投招四电岗：铁路专业怎么选才对口 铁路有个四电岗，本科就能报，很多家长没听过。#铁路专业 #铁路专业报考 #铁路专业毕业后能干什么 #铁路专业学校 #原创剪辑",
+       "Caption": "铁路有个四电岗，本科就能报，很多家长没听过。#铁路专业 #铁路专业报考 #铁路专业毕业后能干什么 #铁路专业学校 #原创剪辑",
+       "ItemTitle": "省铁投招四电岗：铁路专业怎么选才对口"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7711655889695442410/?region=CN&mid=7553590964759431195&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=GYIyJSofmGPPJ_eax6XiIl1N6wB1xxAzFI8pYcvz5Qw-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/oUDAIBALZIALA7AAQNBCqvQpqemnGe7EGfPWkK",
+        "UrlList": [
+         "https://p9-sign.douyinpic.com/tos-cn-i-0813/oUDAIBALZIALA7AAQNBCqvQpqemnGe7EGfPWkK~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=07dHXJSuOvb%2F5xrMN1weh3ciPMQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/oUDAIBALZIALA7AAQNBCqvQpqemnGe7EGfPWkK~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=ZyhuEzyFnXuJ%2FgWD96PPgyiNOH4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/oUDAIBALZIALA7AAQNBCqvQpqemnGe7EGfPWkK~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=pX6hRp5TueS0wpRnEmdSS4NbX0Q%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 4,
+       "ShareCountI64": 3,
+       "CollectCount": 8
+      }
+     },
+     "RelatedUserInfo": {
+      "7711655889695442410.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7711652481591202532,
+       "CreateTime": 1795509012,
+       "GroupId": 7711652481591202532,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "能源动力工程，学了能去哪？ 孩子想学能源与动力工程，先别急着看名字，听我说完。#能源动力与工程 #能源动力专业 #能源动力类 #能源动力 #原创剪辑",
+       "Caption": "孩子想学能源与动力工程，先别急着看名字，听我说完。#能源动力与工程 #能源动力专业 #能源动力类 #能源动力 #原创剪辑",
+       "ItemTitle": "能源动力工程，学了能去哪？"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7711652481591202532/?region=CN&mid=7711652463107279652&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=eaPG5YFnHwewmGlQ2C5aI1HUIZZ2256bG5KOE99JI8g-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 961,
+        "Uri": "tos-cn-p-0015/oggACBiqxuB9e4gPV1YkiIFAf2DAM1IASbE0WT",
+        "UrlList": [
+         "https://p11-sign.douyinpic.com/tos-cn-p-0015/oggACBiqxuB9e4gPV1YkiIFAf2DAM1IASbE0WT~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=Sj%2FT4brT6dLpCZ%2BqsgCLAE%2FAxAk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p3-sign.douyinpic.com/tos-cn-p-0015/oggACBiqxuB9e4gPV1YkiIFAf2DAM1IASbE0WT~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=qucTddzQ1Nk0VlSX8PRXmoku%2FTI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-p-0015/oggACBiqxuB9e4gPV1YkiIFAf2DAM1IASbE0WT~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=mCS4oclhaxm%2FpB5G9%2BCVP2SNMUE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 2,
+       "ShareCountI64": 0,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7711652463107279652.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      },
+      "7711652481591202532.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7711336383499888106,
+       "CreateTime": 1795435414,
+       "GroupId": 7711336383499888106,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "通信工程专业怎么选：学的什么、毕业去哪？ 孩子想学通信工程，先别急着看热度，听我说完#通信工程 #通信工程专业 #通信工程专业解读 #通信 #原创剪辑",
+       "Caption": "孩子想学通信工程，先别急着看热度，听我说完#通信工程 #通信工程专业 #通信工程专业解读 #通信 #原创剪辑",
+       "ItemTitle": "通信工程专业怎么选：学的什么、毕业去哪？"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7711336383499888106/?region=CN&mid=7632240157672638480&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=rzAfFlMc9XtBsbVFtxKovgBzMnkLPixWhZST9CoLa6c-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813c001/okCAEEQFVjMA7fAdazAfWfQB8JGAAWgBrNQvnN",
+        "UrlList": [
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/okCAEEQFVjMA7fAdazAfWfQB8JGAAWgBrNQvnN~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=H3GWmvkcQKT86GklpLYMzjRHkAg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p3-sign.douyinpic.com/tos-cn-i-0813c001/okCAEEQFVjMA7fAdazAfWfQB8JGAAWgBrNQvnN~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=1zWCLieFGC0EeNM9SkggqqYO%2BhY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/okCAEEQFVjMA7fAdazAfWfQB8JGAAWgBrNQvnN~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=SNgOh0HTEEjBD%2BRsH9jZNygOK7o%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 3,
+       "ShareCountI64": 1,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7711336383499888106.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7711162293804010601,
+       "CreateTime": 1795394881,
+       "GroupId": 7711162293804010601,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "高考报名最后一关，签字别漏！ 所有的高三家长，孩子网上报名交了，是不是就完事了？#高考报名 #高考报名倒计时 #高考倒计时\n#高考加油  #原创剪辑",
+       "Caption": "所有的高三家长，孩子网上报名交了，是不是就完事了？#高考报名 #高考报名倒计时 #高考倒计时\n#高考加油  #原创剪辑",
+       "ItemTitle": "高考报名最后一关，签字别漏！"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7711162293804010601/?region=CN&mid=7632240157672638480&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=rY3sqMLxF1i7Jex8KWVNLpZFZLX0DZ1sbcY6sifpfqw-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/ocI9zDrA4VbroKiDDAEeOAFAFAACWgfiEjAAAM",
+        "UrlList": [
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/ocI9zDrA4VbroKiDDAEeOAFAFAACWgfiEjAAAM~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=f3CkWnn5yaF06%2BpEYEqfNr0NZjA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/ocI9zDrA4VbroKiDDAEeOAFAFAACWgfiEjAAAM~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=prBpV676%2FopTTSKyd0pWELpcp50%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/ocI9zDrA4VbroKiDDAEeOAFAFAACWgfiEjAAAM~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=qxchQxrh%2BVYl3JOqYvltb%2F5OiM4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 3,
+       "ShareCountI64": 1,
+       "CollectCount": 1
+      }
+     },
+     "RelatedUserInfo": {
+      "7711162293804010601.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7710902475456408019,
+       "CreateTime": 1795334387,
+       "GroupId": 7710902475456408019,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "国网一批报名将截止，升学通道自查三样 国家电2027七年校招一批，还剩三天就截止了。#国网 #国网电力 #国网考试 #国网湖南电力人 #原创视频",
+       "Caption": "国家电2027七年校招一批，还剩三天就截止了。#国网 #国网电力 #国网考试 #国网湖南电力人 #原创视频",
+       "ItemTitle": "国网一批报名将截止，升学通道自查三样"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7710902475456408019/?region=CN&mid=7491928508722169906&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=bBQHYKPKkGczRZrSITAUrF2u7a6sOSFPoiGQBpGfPRs-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813/o89CDFAoAodfAtA3br8FAwDFfAIAQAwPDqQ5Eg",
+        "UrlList": [
+         "https://p3-sign.douyinpic.com/tos-cn-i-0813/o89CDFAoAodfAtA3br8FAwDFfAIAQAwPDqQ5Eg~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=k47PhPYyPLeTth0S9rUc21GAgrs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/o89CDFAoAodfAtA3br8FAwDFfAIAQAwPDqQ5Eg~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=e%2FcMb60q13GF2RDed6JTIJQH5aw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813/o89CDFAoAodfAtA3br8FAwDFfAIAQAwPDqQ5Eg~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=HXNwYDlnmkhXfEUp%2BaHJUCnvTG4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 5,
+       "DiggCountI64": 4,
+       "ShareCountI64": 1,
+       "CollectCount": 3
+      }
+     },
+     "RelatedUserInfo": {
+      "7710902475456408019.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7710889724084858729,
+       "CreateTime": 1795331418,
+       "GroupId": 7710881579488301028,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "南网笔试11月下旬开考，电气升学通道 南网笔试就在这两周！孩子投了南网的家长，听我一句。#南网 #南网电气 #南网备考 #南网笔试 #原创视频",
+       "Caption": "南网笔试就在这两周！孩子投了南网的家长，听我一句。#南网 #南网电气 #南网备考 #南网笔试 #原创视频",
+       "ItemTitle": "南网笔试11月下旬开考，电气升学通道"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7710889724084858729/?region=CN&mid=7553590964759431195&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=_EIPFn0bmUMsn1H0mHnVmkWgqVkHC3cbz8MrEwYvvZE-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813c001/ooBMEAQTw2CvzAAKAAIllAAgiTaPtNIDViwIP",
+        "UrlList": [
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/ooBMEAQTw2CvzAAKAAIllAAgiTaPtNIDViwIP~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=aZrogzdEkhIgWqxKv%2BQoNz0cpfo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/ooBMEAQTw2CvzAAKAAIllAAgiTaPtNIDViwIP~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=W93hZpqaU79xP4jq4ZC%2FexixUCs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/ooBMEAQTw2CvzAAKAAIllAAgiTaPtNIDViwIP~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=vqwwKGK8kG5RpvqkYCAPgqaWeYI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 1,
+       "DiggCountI64": 1,
+       "ShareCountI64": 0,
+       "CollectCount": 1
+      }
+     },
+     "RelatedUserInfo": {
+      "7710889724084858729.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7710132539944598611,
+       "CreateTime": 1795155123,
+       "GroupId": 7710132539944598611,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "电气专业怎么选，笔试12月6日 国网报名笔试倒计时～#国网 #国网电力 #国网考试 #电气 #电气工程",
+       "Caption": "国网报名笔试倒计时～#国网 #国网电力 #国网考试 #电气 #电气工程",
+       "ItemTitle": "电气专业怎么选，笔试12月6日"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7710132539944598611/?region=CN&mid=7529184760859428874&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=m.aX5iCvu5Ohb9oet_XSkR54S9oeMQy9Orq6VgvD6Pc-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 720,
+        "Uri": "tos-cn-i-0813c001/oA8IA1beHforLCA8IkIQ25pGAIRDM3AfRAfHQA",
+        "UrlList": [
+         "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/oA8IA1beHforLCA8IkIQ25pGAIRDM3AfRAfHQA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=835BCpDBiY93PZLGxy2sOs9kGBg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/oA8IA1beHforLCA8IkIQ25pGAIRDM3AfRAfHQA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=XUmX%2FnOyNdLd9sp2aNyu24VIVCM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/oA8IA1beHforLCA8IkIQ25pGAIRDM3AfRAfHQA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=u0HqcaTiUgKMUcQI5CXsmB0%2FzMo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 3,
+       "DiggCountI64": 3,
+       "ShareCountI64": 0,
+       "CollectCount": 2
+      }
+     },
+     "RelatedUserInfo": {
+      "7710519451629016979.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      },
+      "7710081177297947411.1323429717615187": {
+       "BaseInfo": {
+        "OpenId": "_000URMXZTq5uxEeVmy0gb4v1Uelqg0LOTqi",
+        "ShortId": 3484725581,
+        "Nickname": "阿娜尔古丽",
+        "Signature": "",
+        "OpenUniqueId": ""
+       }
+      },
+      "7710132539944598611.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    },
+    {
+     "ItemInfo": {
+      "BaseInfo": {
+       "Id": 7709470863763483903,
+       "CreateTime": 1795001064,
+       "GroupId": 7709470863763483903,
+       "OpenUserId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+       "Desc": "路局招聘网申：三处细节各局不同 报名铁路局，你以为全国一套材料清单？三处细节，各局不一样。#铁路#铁路招聘  #铁路网申 #铁路局 #铁路职工 #原创",
+       "Caption": "报名铁路局，你以为全国一套材料清单？三处细节，各局不一样。#铁路#铁路招聘  #铁路网申 #铁路局 #铁路职工 #原创",
+       "ItemTitle": "路局招聘网申：三处细节各局不同"
+      },
+      "MarkerInfo": {
+       "IsCollected": true
+      },
+      "StatusInfo": {
+       "IsUserDigged": true
+      },
+      "ShareInfo": {
+       "Url": "https://www.iesdouyin.com/share/video/7709470863763483903/?region=CN&mid=7372966256951101475&u_code=191ad9jc8&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=nRjmfjOodAe4CIYkPe.tcMQapn0opKG7TEfg3xAEgB0-&share_version=400000&ts=1796735479&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+      },
+      "VideoInfo": {
+       "Cover": {
+        "Width": 540,
+        "Height": 791,
+        "Uri": "tos-cn-i-0813/oIBeD8EAGuAFREYiDz75tff8AqDRBEAI2ArV39",
+        "UrlList": [
+         "https://p3-sign.douyinpic.com/tos-cn-i-0813/oIBeD8EAGuAFREYiDz75tff8AqDRBEAI2ArV39~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=1neD6HmRfcR7Qfc%2FyUKI%2BdCDQEU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/oIBeD8EAGuAFREYiDz75tff8AqDRBEAI2ArV39~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=eepnwAj8fl5vkDLUul9NKGt8NFo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A",
+         "https://p11-sign.douyinpic.com/tos-cn-i-0813/oIBeD8EAGuAFREYiDz75tff8AqDRBEAI2ArV39~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797944400&x-signature=xUvwmBUyQawgzNvYMRCxm7QMbso%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=2026120821111904118E2EE5C4EEFE7A2A"
+        ]
+       }
+      },
+      "StatisticsInfo": {
+       "CommentCountI64": 0,
+       "DiggCountI64": 9,
+       "ShareCountI64": 3,
+       "CollectCount": 6
+      }
+     },
+     "RelatedUserInfo": {
+      "7709470863763483903.109170571394": {
+       "BaseInfo": {
+        "OpenId": "_000_Ul3qrF0avmEBdWKokEGbCf4kW-rdpvH",
+        "ShortId": 2053396983,
+        "Nickname": "小李说升学｜校招",
+        "Signature": "专注铁路、地铁、电网国网国企校招\n拆解政策，捋清升学路线～\n把公告拆成家长能看懂的话\n输出真实落地有用的升学内容💡",
+        "OpenUniqueId": ""
+       }
+      }
+     }
+    }
+   ],
+   "FilterReason": {}
+  }
+ },
+ "meta": {
+  "schema_version": "1"
+ }
+}
